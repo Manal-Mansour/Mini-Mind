@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lesson 1</title>
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <div class="BigContainer">
+      <div class="upBlue carousel slide mb-6">
+        <h3 class="h3lesson">Branching In Flowcharts</h3>
+        <div class="LessonContanir">
+          <div class="Video">
+            <iframe
+              class="video"
+              src=" https://www.youtube.com/embed/P25nBYBtb-c?si=QJwb_mNRJTIw1af7"
+              title="YouTube video player"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>
+
+          <div class="LNotes">
+            <textarea class="Lnotes">
+Here you can write your notes  
+              </textarea
+            >
+          </div>
+        </div>
+        <div class="down">
+          <p class="Lsmallp">
+            The primary focus of this lesson is **Decision Flowcharts** (also
+            known as **Branching Flowcharts**). **Key Concepts Covered:** *
+            **Decision Flowcharts:** These flowcharts introduce the concept of
+            **taking a decision** or **branching** in the problem-solving
+            process, which was not possible with the simple, sequential
+            flowcharts covered previously. * **The Decision Symbol:** The key
+            new element is the **Diamond** shape, which represents the decision
+            point. * It contains a **condition** (often an "If" statement, e.g.,
+            `X >= 50`). * It must have a minimum of **two outgoing paths**: one
+            for **Yes/True** and one for **No/False**. * All resulting paths
+            must eventually merge back into a single line before reaching the
+            `End` symbol. * **Problem Examples Demonstrated:** * **Success
+            Condition:** Creating a flowchart to input a student's grade and
+            display the message "Successful" only if the grade is greater than
+            or equal to 50. * **Handling Errors (Division):** Designing a
+            flowchart to calculate the division of two numbers. It includes a
+            decision to check if the divisor is zero. If it is zero, the output
+            is "Undefined" (as division by zero is mathematically impossible);
+            otherwise, the normal division calculation is performed. * **Even or
+            Odd Check:** A flowchart to determine if an input number is **Even**
+            or **Odd** by checking if it is divisible by 2 with no remainder. *
+            **Multiple Outcomes (Nested Decisions):** Solving complex problems
+            with three or more possible results, such as classifying a
+            temperature degree as **Equal to Zero, Above Zero, or Below Zero**,
+            by using more than one diamond shape in sequence. The lesson
+            concludes by encouraging students to practice drawing these
+            flowcharts to reinforce their understanding of the decision-making
+            process.
+          </p>
+          <div class="stopwatch">
+            <div class="timer">
+              <h1>Stop Watch</h1>
+              <div id="time">
+                <span class="digit" id="hr"> 00</span>
+                <span class="txt">Hr</span>
+                <span class="digit" id="min"> 00</span>
+                <span class="txt">Min</span>
+                <span class="digit" id="sec"> 00</span>
+                <span class="txt">Sec</span>
+                <span class="digit" id="count"> 00</span>
+              </div>
+              <div id="buttons">
+                <button class="btn timebtn" id="start">Start</button>
+                <button class="btn timebtn" id="stop">Stop</button>
+                <button class="btn timebtn" id="reset">Reset</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a
+          style="
+            background-color: #99b5c1;
+            margin: 20px;
+            justify-self: center;
+            text-align: center;
+            width: 600px;
+            height: 50px;
+            text-justify: center;
+            font-size: 40px;
+            color: #ffffff;
+            margin-right: 200px;
+          "
+          class="w-100 button-class btn btn-primary btn-lg subject-card"
+          href="./computer.html"
+          type="submit"
+        >
+          Back
+        </a>
+      </div>
+    </div>
+    <script src="../index.js"></script>
+  </body>
+</html>
